@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PS5 Controller (HID)</string>
+    <string name="status_iniciando">Iniciando...</string>
+    <string name="status_root_ok">Root OK</string>
+    <string name="status_root_fail">Root requerido ❌</string>
+    <string name="status_hid_ok">HID activo ✔</string>
+    <string name="status_hid_fail">Error HID ❌</string>
+    <string name="btn_pair">Emparejar</string>
+</resources>
